@@ -36,7 +36,7 @@ A much more involved demo can be seen in [`demo/`](https://github.com/jladan/ng-
 Types of Graph(ic)s
 -------------------
 
-The following graphs and graphical elements are included (full details in [api reference]()):
+The following graphs and graphical elements are included (full details in [api reference](./api-reference)):
 
 ### `plot`
 
